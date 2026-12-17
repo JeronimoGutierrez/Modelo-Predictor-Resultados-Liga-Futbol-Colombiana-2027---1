@@ -1,0 +1,125 @@
+# Diccionario de Variables: Dataset Liga Colombiana de Fútbol
+
+## 1. Reglas Generales de Nomenclatura
+* **Prefijos de Tiempo:**
+  * *(Sin prefijo)*: Tiempo Completo (90 minutos reglamentarios).
+  * **`1T_`**: Primer Tiempo.
+  * **`2T_`**: Segundo Tiempo.
+* **Sufijos de Equipo:**
+  * **`L`**: Equipo Local.
+  * **`V`**: Equipo Visitante.
+
+---
+
+## 2. Variables Generales (Comunes a todos los archivos)
+
+| Sigla | Descripción |s
+| :--- | :--- |
+| `id` | Identificador único del partido |
+| `Fecha` | Fecha en la que se disputó el encuentro |
+| `Pais` | País de la competición (Colombia) |
+| `Liga` | Nombre del torneo o división |
+| `Temporada` | Año o semestre competitivo |
+| `EquipoLocal` | Nombre del club que juega en casa |
+| `EquipoVisitante` | Nombre del club que juega fuera de casa |
+
+---
+
+## 3. Archivo Base: Goles y Resultados
+
+| Sigla | Descripción |
+| :--- | :--- |
+| `GolesTotalesLocal` | Goles anotados por el equipo local al finalizar el partido |
+| `GolesTotalesVisitante` | Goles anotados por el equipo visitante al finalizar el partido |
+| `ResultadoFinal` | Resultado final del partido (L = Local, E = Empate, V = Visitante) |
+| `1T_GL` | Goles del equipo local en el primer tiempo |
+| `1T_GV` | Goles del equipo visitante en el primer tiempo |
+| `1T_RF` | Resultado parcial al finalizar el primer tiempo |
+| `2T_GL` | Goles del equipo local únicamente en el segundo tiempo |
+| `2T_GV` | Goles del equipo visitante únicamente en el segundo tiempo |
+| `2T_RF` | Resultado parcial considerando solo el segundo tiempo |
+
+---
+
+## 4. Párrafo 1: Tiros de Esquina y Tarjetas Amarillas
+
+| Sigla | Descripción |
+| :--- | :--- |
+| `C_L` | Tiros de esquina (Córners) totales del equipo local |
+| `C_V` | Tiros de esquina (Córners) totales del equipo visitante |
+| `1T_CL` | Tiros de esquina del local en el primer tiempo |
+| `1T_CV` | Tiros de esquina del visitante en el primer tiempo |
+| `2T_CL` | Tiros de esquina del local en el segundo tiempo |
+| `2T_CV` | Tiros de esquina del visitante en el segundo tiempo |
+| `TA_L` | Tarjetas amarillas totales recibidas por el local |
+| `TA_V` | Tarjetas amarillas totales recibidas por el visitante |
+| `1T_TAL` | Tarjetas amarillas del local en el primer tiempo |
+| `1T_TAV` | Tarjetas amarillas del visitante en el primer tiempo |
+| `2T_TAL` | Tarjetas amarillas del local en el segundo tiempo |
+| `2T_TAV` | Tarjetas amarillas del visitante en el segundo tiempo |
+
+---
+
+## 5. Párrafo 2: Posesión y Remates
+
+| Sigla | Descripción |
+| :--- | :--- |
+| `PB_L` | Porcentaje de posesión de balón total del local |
+| `PB_V` | Porcentaje de posesión de balón total del visitante |
+| `1T_PBL` | Posesión de balón del local en el primer tiempo (%) |
+| `1T_PBV` | Posesión de balón del visitante en el primer tiempo (%) |
+| `2T_PBL` | Posesión de balón del local en el segundo tiempo (%) |
+| `2T_PBV` | Posesión de balón del visitante en el segundo tiempo (%) |
+| `TT_L` | Tiros totales realizados por el equipo local |
+| `TT_V` | Tiros totales realizados por el equipo visitante |
+| `1T_TTL` | Tiros totales del local en el primer tiempo |
+| `1T_TTV` | Tiros totales del visitante en el primer tiempo |
+| `2T_TTL` | Tiros totales del local en el segundo tiempo |
+| `2T_TTV` | Tiros totales del visitante en el segundo tiempo |
+| `TArco_L` | Tiros directos al arco totales del local |
+| `TArco_V` | Tiros directos al arco totales del visitante |
+| `1T_TArcoL` | Tiros al arco del local en el primer tiempo |
+| `1T_TArcoV` | Tiros al arco del visitante en el primer tiempo |
+| `2T_TArcoL` | Tiros al arco del local en el segundo tiempo |
+| `2T_TArcoV` | Tiros al arco del visitante en el segundo tiempo |
+| `TDesv_L` | Tiros desviados totales del equipo local |
+| `TDesv_V` | Tiros desviados totales del equipo visitante |
+| `1T_TDesvL` | Tiros desviados del local en el primer tiempo |
+| `1T_TDesvV` | Tiros desviados del visitante en el primer tiempo |
+| `2T_TDesvL` | Tiros desviados del local en el segundo tiempo |
+| `2T_TDesvV` | Tiros desviados del visitante en el segundo tiempo |
+
+---
+
+## 6. Párrafo 3: Goles Esperados (xG)
+
+| Sigla | Descripción |
+| :--- | :--- |
+| `xG_L` | Goles esperados totales del local |
+| `xG_V` | Goles esperados totales del visitante |
+| `1T_xGL` | Goles esperados del local en el primer tiempo |
+| `1T_xGV` | Goles esperados del visitante en el primer tiempo |
+| `2T_xGL` | Goles esperados del local en el segundo tiempo |
+| `2T_xGV` | Goles esperados del visitante en el segundo tiempo |
+
+---
+
+## 7. Párrafo 4: Cuotas y Mercados de Apuestas
+
+| Sigla | Descripción |
+| :--- | :--- |
+| `L` | Cuota por victoria del equipo local |
+| `E` | Cuota por empate |
+| `V` | Cuota por victoria del equipo visitante |
+| `Mas05` | Cuota a Más de 0.5 goles totales en el partido |
+| `Menos05` | Cuota a Menos de 0.5 goles totales en el partido |
+| `Mas15` | Cuota a Más de 1.5 goles totales |
+| `Menos15` | Cuota a Menos de 1.5 goles totales |
+| `Mas25` | Cuota a Más de 2.5 goles totales |
+| `Menos25` | Cuota a Menos de 2.5 goles totales |
+| `Mas35` | Cuota a Más de 3.5 goles totales |
+| `Menos35` | Cuota a Menos de 3.5 goles totales |
+| `Mas45` | Cuota a Más de 4.5 goles totales |
+| `Menos45` | Cuota a Menos de 4.5 goles totales |
+| `AmbosMarcan_Si` | Cuota a que ambos equipos anotan al menos un gol |
+| `AmbosMarcan_No` | Cuota a que al menos un equipo no anota |
